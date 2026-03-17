@@ -1,0 +1,21 @@
+wix-lightspeed-bridge/
+  src/
+    app.ts
+    routes/
+      wixWebhook.ts
+      lightspeedWebhook.ts
+    services/
+      wix.ts
+      lightspeed.ts
+      mapper.ts
+    db/
+      prisma.ts
+    config/
+      env.ts
+  prisma/
+    schema.prisma
+  tests/
+  .env.example
+  package.json
+  tsconfig.json
+  README.md
